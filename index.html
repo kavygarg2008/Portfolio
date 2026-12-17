@@ -17,17 +17,18 @@
        CSS CUSTOM PROPERTIES & COLOR SCHEMES
        ========================================================================== */
     :root {
-      --bg-dark: #07090e;
-      --bg-darker: #040508;
-      --bg-card: rgba(15, 23, 42, 0.65);
-      --bg-card-hover: rgba(30, 41, 69, 0.75);
-      --border-color: rgba(255, 255, 255, 0.08);
-      --border-color-glow: rgba(168, 85, 247, 0.4);
+      --bg-dark: #0d080e;
+      --bg-darker: #070408;
+      --bg-card: rgba(27, 16, 27, 0.7);
+      --bg-card-hover: rgba(43, 24, 42, 0.82);
+      --border-color: rgba(255, 224, 200, 0.09);
+      --border-color-glow: rgba(249, 115, 22, 0.45);
       
-      /* Dynamic Theme Accents */
-      --accent-primary: #a855f7;
-      --accent-secondary: #06b6d4;
-      --accent-gradient: linear-gradient(135deg, #a855f7 0%, #06b6d4 100%);
+      /* Dynamic Theme Accents — Warm Sunset Temperature (Default) */
+      --accent-primary: #fb7185;
+      --accent-secondary: #f59e0b;
+      --accent-gradient: linear-gradient(135deg, #f97316 0%, #fb7185 52%, #c084fc 100%);
+      --heading-gradient: linear-gradient(135deg, #fff7ed 15%, #fdba74 55%, #fb7185 92%);
       
       --accent-violet: #8b5cf6;
       --accent-purple: #a855f7;
@@ -37,45 +38,81 @@
       --accent-amber: #f59e0b;
       --accent-emerald: #10b981;
       
-      --text-main: #f3f4f6;
-      --text-muted: #9ca3af;
-      --text-dim: #64748b;
+      --text-main: #f8f1ed;
+      --text-muted: #b7a9a4;
+      --text-dim: #7c6f72;
       
-      --glow-accent: 0 0 35px rgba(168, 85, 247, 0.3);
-      --glow-cyan: 0 0 35px rgba(6, 182, 212, 0.25);
-      --glow-pill: 0 0 16px rgba(168, 85, 247, 0.35);
+      --glow-accent: 0 0 38px rgba(249, 115, 22, 0.28);
+      --glow-cyan: 0 0 35px rgba(245, 158, 11, 0.24);
+      --glow-pill: 0 0 18px rgba(251, 113, 133, 0.34);
 
       --font-heading: 'Outfit', sans-serif;
       --font-body: 'Space Grotesk', sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
 
-      --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-      --transition-bounce: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+      --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-bounce: all 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
 
     /* Alternate Theme Palettes */
+    [data-theme="purple"] {
+      --bg-dark: #07090e;
+      --bg-darker: #040508;
+      --bg-card: rgba(15, 23, 42, 0.65);
+      --bg-card-hover: rgba(30, 41, 69, 0.75);
+      --border-color: rgba(255, 255, 255, 0.08);
+      --accent-primary: #a855f7;
+      --accent-secondary: #06b6d4;
+      --accent-gradient: linear-gradient(135deg, #a855f7 0%, #06b6d4 100%);
+      --heading-gradient: linear-gradient(135deg, #ffffff 15%, #c084fc 55%, #38bdf8 90%);
+      --border-color-glow: rgba(168, 85, 247, 0.4);
+      --glow-accent: 0 0 35px rgba(168, 85, 247, 0.3);
+      --glow-pill: 0 0 16px rgba(168, 85, 247, 0.35);
+    }
+
     [data-theme="cyan"] {
+      --bg-dark: #060b12;
+      --bg-darker: #03060b;
+      --bg-card: rgba(12, 24, 42, 0.68);
+      --bg-card-hover: rgba(20, 38, 66, 0.78);
+      --border-color: rgba(186, 230, 253, 0.09);
       --accent-primary: #00f2fe;
       --accent-secondary: #4facfe;
       --accent-gradient: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+      --heading-gradient: linear-gradient(135deg, #f0f9ff 15%, #7dd3fc 55%, #38bdf8 90%);
       --border-color-glow: rgba(0, 242, 254, 0.4);
       --glow-accent: 0 0 35px rgba(0, 242, 254, 0.3);
+      --glow-pill: 0 0 16px rgba(0, 242, 254, 0.32);
     }
 
     [data-theme="emerald"] {
+      --bg-dark: #060d0b;
+      --bg-darker: #030807;
+      --bg-card: rgba(12, 29, 25, 0.68);
+      --bg-card-hover: rgba(18, 45, 38, 0.78);
+      --border-color: rgba(167, 243, 208, 0.09);
       --accent-primary: #10b981;
       --accent-secondary: #06b6d4;
       --accent-gradient: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);
+      --heading-gradient: linear-gradient(135deg, #ecfdf5 15%, #6ee7b7 55%, #2dd4bf 90%);
       --border-color-glow: rgba(16, 185, 129, 0.4);
       --glow-accent: 0 0 35px rgba(16, 185, 129, 0.3);
+      --glow-pill: 0 0 16px rgba(16, 185, 129, 0.32);
     }
 
     [data-theme="rose"] {
+      --bg-dark: #10070c;
+      --bg-darker: #090306;
+      --bg-card: rgba(34, 15, 24, 0.7);
+      --bg-card-hover: rgba(52, 21, 35, 0.8);
+      --border-color: rgba(254, 205, 211, 0.09);
       --accent-primary: #f43f5e;
       --accent-secondary: #fb923c;
       --accent-gradient: linear-gradient(135deg, #f43f5e 0%, #fb923c 100%);
+      --heading-gradient: linear-gradient(135deg, #fff1f2 15%, #fda4af 55%, #fb923c 90%);
       --border-color-glow: rgba(244, 63, 94, 0.4);
       --glow-accent: 0 0 35px rgba(244, 63, 94, 0.3);
+      --glow-pill: 0 0 16px rgba(244, 63, 94, 0.34);
     }
 
     /* ==========================================================================
@@ -101,10 +138,24 @@
       overflow-x: hidden;
       position: relative;
       background-image: 
-        radial-gradient(circle at 15% 15%, rgba(139, 92, 246, 0.08) 0%, transparent 40%),
-        radial-gradient(circle at 85% 75%, rgba(6, 182, 212, 0.07) 0%, transparent 45%),
-        radial-gradient(circle at 50% 50%, rgba(236, 72, 153, 0.04) 0%, transparent 50%);
+        radial-gradient(circle at 15% 15%, rgba(249, 115, 22, 0.11) 0%, transparent 42%),
+        radial-gradient(circle at 85% 75%, rgba(251, 113, 133, 0.09) 0%, transparent 45%),
+        radial-gradient(circle at 50% 45%, rgba(245, 158, 11, 0.06) 0%, transparent 52%);
       background-attachment: fixed;
+      transition: background-color 0.6s ease, color 0.4s ease;
+    }
+
+    /* Top Scroll Progress Indicator */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: var(--accent-gradient);
+      box-shadow: 0 0 12px var(--accent-primary);
+      z-index: 2000;
+      transition: width 0.12s ease-out;
     }
 
     /* Interactive Cursor Spotlight */
@@ -116,8 +167,8 @@
       height: 100vh;
       pointer-events: none;
       z-index: 1;
-      background: radial-gradient(600px circle at var(--mouse-x, 50vw) var(--mouse-y, 50vh), rgba(168, 85, 247, 0.07), transparent 80%);
-      transition: background 0.1s ease;
+      background: radial-gradient(640px circle at var(--mouse-x, 50vw) var(--mouse-y, 50vh), rgba(249, 115, 22, 0.085), transparent 80%);
+      transition: background 0.15s ease;
     }
 
     /* Custom Scrollbar */
@@ -230,15 +281,16 @@
       gap: 0.5rem;
       padding: 0.4rem 1.1rem;
       border-radius: 50px;
-      background: rgba(168, 85, 247, 0.12);
-      border: 1px solid rgba(168, 85, 247, 0.35);
-      color: var(--accent-primary);
+      background: rgba(249, 115, 22, 0.12);
+      border: 1px solid var(--border-color-glow);
+      color: var(--accent-secondary);
       font-size: 0.85rem;
       font-weight: 600;
       letter-spacing: 1.5px;
       text-transform: uppercase;
       margin-bottom: 1rem;
       box-shadow: var(--glow-pill);
+      transition: var(--transition-smooth);
     }
 
     .section-title {
@@ -256,7 +308,7 @@
     }
 
     .gradient-text {
-      background: linear-gradient(135deg, #ffffff 15%, #c084fc 55%, #38bdf8 90%);
+      background: var(--heading-gradient);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       display: inline-block;
@@ -276,7 +328,7 @@
       -webkit-backdrop-filter: blur(18px);
       border: 1px solid var(--border-color);
       border-radius: 24px;
-      transition: var(--transition-smooth);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease, box-shadow 0.45s ease, background 0.5s ease;
       position: relative;
       overflow: hidden;
     }
@@ -288,19 +340,34 @@
       left: -100%;
       width: 100%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
-      transition: 0.6s ease;
+      background: linear-gradient(90deg, transparent, rgba(255, 232, 214, 0.08), transparent);
+      transition: 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+      pointer-events: none;
+    }
+
+    .glass-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(380px circle at var(--card-x, 50%) var(--card-y, 50%), rgba(249, 115, 22, 0.12), transparent 65%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
       pointer-events: none;
     }
 
     .glass-card:hover {
+      background: var(--bg-card-hover);
       border-color: var(--border-color-glow);
-      transform: translateY(-6px);
-      box-shadow: 0 25px 50px -15px rgba(0, 0, 0, 0.7), var(--glow-accent);
+      transform: translateY(-8px) scale(1.01);
+      box-shadow: 0 28px 55px -15px rgba(0, 0, 0, 0.75), var(--glow-accent);
     }
 
     .glass-card:hover::before {
       left: 100%;
+    }
+
+    .glass-card:hover::after {
+      opacity: 1;
     }
 
     /* Buttons */
@@ -323,29 +390,46 @@
       z-index: 1;
     }
 
+    .btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+      transform: skewX(-22deg);
+      transition: left 0.65s ease;
+      z-index: -1;
+    }
+
+    .btn:hover::after {
+      left: 140%;
+    }
+
     .btn-primary {
       background: var(--accent-gradient);
       color: #fff;
-      box-shadow: 0 4px 20px rgba(168, 85, 247, 0.4);
+      box-shadow: 0 6px 24px rgba(249, 115, 22, 0.35);
     }
 
     .btn-primary:hover {
-      transform: translateY(-3px) scale(1.03);
-      box-shadow: 0 8px 32px rgba(168, 85, 247, 0.65);
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 10px 34px rgba(251, 113, 133, 0.55);
     }
 
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(255, 255, 255, 0.06);
       color: #fff;
-      border: 1px solid rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       backdrop-filter: blur(10px);
     }
 
     .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.13);
       border-color: var(--accent-secondary);
-      transform: translateY(-3px) scale(1.03);
-      box-shadow: 0 4px 20px rgba(6, 182, 212, 0.3);
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 6px 22px rgba(245, 158, 11, 0.28);
     }
 
     /* ==========================================================================
@@ -359,25 +443,25 @@
       width: calc(100% - 3rem);
       max-width: 1140px;
       height: 66px;
-      background: rgba(10, 15, 28, 0.75);
+      background: rgba(20, 12, 22, 0.78);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 224, 200, 0.11);
       border-radius: 40px;
       z-index: 1000;
       display: flex;
       align-items: center;
       justify-content: space-between;
       padding: 0 1.6rem;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
       transition: var(--transition-smooth);
     }
 
     .navbar.scrolled {
       top: 0.8rem;
-      background: rgba(7, 9, 14, 0.9);
+      background: rgba(13, 8, 14, 0.92);
       border-color: var(--border-color-glow);
-      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), var(--glow-accent);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.65), var(--glow-accent);
     }
 
     .nav-brand {
@@ -474,6 +558,7 @@
       box-shadow: 0 0 8px currentColor;
     }
 
+    .dot-sunset { background: linear-gradient(135deg, #f97316, #fb7185); color: #f97316; }
     .dot-purple { background: #a855f7; color: #a855f7; }
     .dot-cyan { background: #00f2fe; color: #00f2fe; }
     .dot-emerald { background: #10b981; color: #10b981; }
@@ -679,13 +764,13 @@
     .hero-interactive-card {
       width: 100%;
       max-width: 420px;
-      background: linear-gradient(145deg, rgba(23, 31, 56, 0.8), rgba(12, 16, 29, 0.95));
+      background: linear-gradient(145deg, rgba(40, 22, 39, 0.85), rgba(16, 10, 19, 0.96));
       border: 1px solid var(--border-color-glow);
       border-radius: 28px;
       padding: 2.2rem;
-      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6), var(--glow-accent);
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.65), var(--glow-accent);
       transform-style: preserve-3d;
-      transition: transform 0.2s ease-out;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s ease, border-color 0.45s ease;
       position: relative;
     }
 
@@ -1152,6 +1237,11 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+      transition: var(--transition-bounce);
+    }
+
+    .project-card:hover .project-icon-box {
+      transform: scale(1.12) rotate(5deg);
     }
 
     .project-badge {
@@ -1161,9 +1251,33 @@
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.5px;
-      background: rgba(168, 85, 247, 0.15);
-      color: #c084fc;
-      border: 1px solid rgba(168, 85, 247, 0.3);
+      background: rgba(249, 115, 22, 0.15);
+      color: #fdba74;
+      border: 1px solid rgba(249, 115, 22, 0.32);
+    }
+
+    .project-live-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.72rem;
+      color: #6ee7b7;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .project-live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 8px #10b981;
+      animation: pulseLive 2s infinite;
+    }
+
+    @keyframes pulseLive {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.35); opacity: 0.65; }
     }
 
     .project-title {
@@ -1192,26 +1306,56 @@
       gap: 1.2rem;
     }
 
+    .project-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
     .project-link-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.55rem;
-      padding: 0.75rem 1.2rem;
+      gap: 0.5rem;
+      padding: 0.72rem 0.95rem;
       border-radius: 12px;
       background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.13);
       color: #fff;
       font-family: var(--font-heading);
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       font-weight: 600;
-      transition: var(--transition-smooth);
+      transition: var(--transition-bounce);
     }
 
     .project-link-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: var(--accent-secondary);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      transform: translateY(-3px);
+    }
+
+    .project-live-btn {
       background: var(--accent-gradient);
       border-color: transparent;
-      box-shadow: 0 8px 24px rgba(168, 85, 247, 0.35);
+      box-shadow: 0 4px 18px rgba(249, 115, 22, 0.3);
+    }
+
+    .project-live-btn:hover {
+      background: var(--accent-gradient);
+      border-color: transparent;
+      box-shadow: 0 10px 26px rgba(251, 113, 133, 0.5);
+      transform: translateY(-3px) scale(1.02);
+    }
+
+    .skill-tag {
+      transition: var(--transition-smooth);
+    }
+
+    .skill-tag:hover {
+      border-color: var(--accent-secondary);
+      color: #fff;
+      background: rgba(249, 115, 22, 0.14);
       transform: translateY(-2px);
     }
 
@@ -1741,19 +1885,25 @@
        ========================================================================== */
     .reveal {
       opacity: 0;
-      transform: translateY(35px);
-      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      transform: translateY(38px) scale(0.97);
+      filter: blur(6px);
+      transition:
+        opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+        filter 0.85s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .reveal.active {
       opacity: 1;
-      transform: translateY(0);
+      transform: translateY(0) scale(1);
+      filter: blur(0);
     }
 
     .delay-1 { transition-delay: 0.1s; }
     .delay-2 { transition-delay: 0.2s; }
     .delay-3 { transition-delay: 0.3s; }
     .delay-4 { transition-delay: 0.4s; }
+    .delay-5 { transition-delay: 0.5s; }
 
     /* ==========================================================================
        RESPONSIVENESS (MOBILE / TABLET)
@@ -1848,6 +1998,9 @@
 </head>
 <body>
 
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
   <!-- Dynamic Cursor Spotlight Follower -->
   <div id="cursor-spotlight"></div>
 
@@ -1885,11 +2038,12 @@
 
     <div class="nav-actions">
       <!-- Theme Accent Switcher Dots -->
-      <div class="theme-switcher" title="Switch Theme Glow Accent">
-        <span class="theme-dot dot-purple active" data-color="purple"></span>
-        <span class="theme-dot dot-cyan" data-color="cyan"></span>
-        <span class="theme-dot dot-emerald" data-color="emerald"></span>
-        <span class="theme-dot dot-rose" data-color="rose"></span>
+      <div class="theme-switcher" title="Switch Theme &amp; Color Temperature">
+        <span class="theme-dot dot-sunset active" data-color="sunset" title="Warm Sunset (Default)"></span>
+        <span class="theme-dot dot-purple" data-color="purple" title="Cosmic Violet"></span>
+        <span class="theme-dot dot-cyan" data-color="cyan" title="Cool Oceanic"></span>
+        <span class="theme-dot dot-emerald" data-color="emerald" title="Aurora Emerald"></span>
+        <span class="theme-dot dot-rose" data-color="rose" title="Warm Crimson"></span>
       </div>
 
       <a href="#contact" class="btn btn-primary nav-cta">Let's Talk</a>
@@ -1954,12 +2108,12 @@
               <div class="stat-label">NST-RU Undergrad</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number">5<span>+</span></div>
-              <div class="stat-label">Active Passions</div>
+              <div class="stat-number"><span class="count-up" data-target="5" style="color: inherit;">5</span><span>+</span></div>
+              <div class="stat-label">Live Web Projects</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number">100<span>%</span></div>
-              <div class="stat-label">Curiosity &amp; Drive</div>
+              <div class="stat-number"><span class="count-up" data-target="100" style="color: inherit;">100</span><span>%</span></div>
+              <div class="stat-label">Complete Python</div>
             </div>
           </div>
         </div>
@@ -2318,18 +2472,19 @@
 
       <div class="projects-grid">
 
-        <!-- Project 1: E-Commerce Website -->
+        <!-- Project 1: ShopNova E-Commerce Website -->
         <div class="glass-card project-card reveal">
           <div>
             <div class="project-header">
-              <div class="project-icon-box" style="background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3);">
+              <div class="project-icon-box" style="background: rgba(249, 115, 22, 0.16); color: #fb923c; border: 1px solid rgba(249, 115, 22, 0.35);">
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
               </div>
               <span class="project-badge">Web Storefront</span>
             </div>
 
-            <h3 class="project-title">E-Commerce Website</h3>
-            <div class="project-repo-path">kavygarg2008/e-commerce-website</div>
+            <div class="project-live-tag"><span class="project-live-dot"></span> Live on Vercel</div>
+            <h3 class="project-title">ShopNova • E-Commerce</h3>
+            <div class="project-repo-path">shopnova-p2o1.vercel.app</div>
             <p class="project-desc">
               A modern online shopping web storefront designed for intuitive product discovery, structured catalog browsing, and a seamless customer experience.
             </p>
@@ -2342,10 +2497,16 @@
               <span class="skill-tag">JavaScript</span>
               <span class="skill-tag">E-Commerce</span>
             </div>
-            <a href="https://github.com/kavygarg2008/e-commerce-website.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-              <span>View on GitHub</span>
-            </a>
+            <div class="project-actions">
+              <a href="https://shopnova-p2o1.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-live-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>Live Demo</span>
+              </a>
+              <a href="https://github.com/kavygarg2008/e-commerce-website.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -2353,14 +2514,15 @@
         <div class="glass-card project-card reveal delay-1">
           <div>
             <div class="project-header">
-              <div class="project-icon-box" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3);">
+              <div class="project-icon-box" style="background: rgba(245, 158, 11, 0.16); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35);">
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle><line x1="12" y1="2" x2="12" y2="9"></line><line x1="12" y1="15" x2="12" y2="22"></line><line x1="2" y1="12" x2="9" y2="12"></line><line x1="15" y1="12" x2="22" y2="12"></line></svg>
               </div>
               <span class="project-badge" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border-color: rgba(245, 158, 11, 0.3);">Interactive UI</span>
             </div>
 
+            <div class="project-live-tag"><span class="project-live-dot"></span> Live on Vercel</div>
             <h3 class="project-title">Spin The Wheel</h3>
-            <div class="project-repo-path">kavygarg2008/spin-the-wheel</div>
+            <div class="project-repo-path">spin-the-wheel-five-omega.vercel.app</div>
             <p class="project-desc">
               An interactive spinner web app featuring smooth rotation mechanics, vibrant wheel segments, and instant random outcome selection for games and decisions.
             </p>
@@ -2373,10 +2535,16 @@
               <span class="skill-tag">JavaScript</span>
               <span class="skill-tag">Animation</span>
             </div>
-            <a href="https://github.com/kavygarg2008/spin-the-wheel.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-              <span>View on GitHub</span>
-            </a>
+            <div class="project-actions">
+              <a href="https://spin-the-wheel-five-omega.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-live-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>Live Demo</span>
+              </a>
+              <a href="https://github.com/kavygarg2008/spin-the-wheel.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -2384,14 +2552,15 @@
         <div class="glass-card project-card reveal delay-2">
           <div>
             <div class="project-header">
-              <div class="project-icon-box" style="background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3);">
+              <div class="project-icon-box" style="background: rgba(16, 185, 129, 0.16); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.35);">
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
               </div>
               <span class="project-badge" style="background: rgba(16, 185, 129, 0.15); color: #34d399; border-color: rgba(16, 185, 129, 0.3);">Search Engine UI</span>
             </div>
 
+            <div class="project-live-tag"><span class="project-live-dot"></span> Live on Vercel</div>
             <h3 class="project-title">MiniGoogle</h3>
-            <div class="project-repo-path">kavygarg2008/minigoogle</div>
+            <div class="project-repo-path">minigoogle-xi.vercel.app</div>
             <p class="project-desc">
               A lightweight search engine web project inspired by Google, focused on clean query input, fast information lookup, and minimalist search UX.
             </p>
@@ -2404,25 +2573,70 @@
               <span class="skill-tag">CSS3</span>
               <span class="skill-tag">JavaScript</span>
             </div>
-            <a href="https://github.com/kavygarg2008/minigoogle.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-              <span>View on GitHub</span>
-            </a>
+            <div class="project-actions">
+              <a href="https://minigoogle-xi.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-live-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>Live Demo</span>
+              </a>
+              <a href="https://github.com/kavygarg2008/minigoogle.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- Project 4: Personal Portfolio -->
+        <!-- Project 4: KisanSetu App -->
         <div class="glass-card project-card reveal delay-3">
           <div>
             <div class="project-header">
-              <div class="project-icon-box" style="background: rgba(168, 85, 247, 0.15); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.3);">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              <div class="project-icon-box" style="background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.35);">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
               </div>
-              <span class="project-badge">This Portfolio</span>
+              <span class="project-badge" style="background: rgba(34, 197, 94, 0.15); color: #4ade80; border-color: rgba(34, 197, 94, 0.3);">AgriTech App</span>
             </div>
 
+            <div class="project-live-tag"><span class="project-live-dot"></span> Live on Vercel</div>
+            <h3 class="project-title">KisanSetu App</h3>
+            <div class="project-repo-path">kisansetu-app-rose.vercel.app</div>
+            <p class="project-desc">
+              A collaborative AgriTech web application designed to bridge farmers with digital agricultural tools, resources, and accessible modern workflows.
+            </p>
+          </div>
+
+          <div class="project-footer">
+            <div class="skill-tags">
+              <span class="skill-tag">AgriTech</span>
+              <span class="skill-tag">Web App</span>
+              <span class="skill-tag">Collaborative</span>
+              <span class="skill-tag">Vercel</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://kisansetu-app-rose.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-live-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>Live Demo</span>
+              </a>
+              <a href="https://github.com/raj-x3/kisansetu_app" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Personal Portfolio -->
+        <div class="glass-card project-card reveal delay-4">
+          <div>
+            <div class="project-header">
+              <div class="project-icon-box" style="background: rgba(251, 113, 133, 0.16); color: #fb7185; border: 1px solid rgba(251, 113, 133, 0.35);">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <span class="project-badge" style="background: rgba(251, 113, 133, 0.15); color: #fb7185; border-color: rgba(251, 113, 133, 0.32);">This Portfolio</span>
+            </div>
+
+            <div class="project-live-tag"><span class="project-live-dot"></span> Live on Vercel</div>
             <h3 class="project-title">Developer Portfolio</h3>
-            <div class="project-repo-path">kavygarg2008/Portfolio</div>
+            <div class="project-repo-path">portfolio-psi-two-adopyfjj96.vercel.app</div>
             <p class="project-desc">
               My personal portfolio website crafted in a single unified HTML architecture featuring glassmorphism, interactive particle canvas, theme switching, and responsive layout.
             </p>
@@ -2435,10 +2649,16 @@
               <span class="skill-tag">Vanilla JS</span>
               <span class="skill-tag">Open Source</span>
             </div>
-            <a href="https://github.com/kavygarg2008/Portfolio.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-              <span>View Portfolio Repo</span>
-            </a>
+            <div class="project-actions">
+              <a href="https://portfolio-psi-two-adopyfjj96.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-live-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>Live Demo</span>
+              </a>
+              <a href="https://github.com/kavygarg2008/Portfolio.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -2685,7 +2905,7 @@
                 </div>
                 <div>
                   <div class="contact-label">Email Me At</div>
-                  <div class="contact-val" id="email-address">kavya.garg@nst.rishihood.edu.in</div>
+                  <div class="contact-val" id="email-address">kavya.g26@nst.rishihood.edu.in</div>
                 </div>
                 <button class="copy-email-btn" id="copy-btn" title="Copy to clipboard">Copy</button>
               </div>
@@ -2843,20 +3063,42 @@
       });
 
       /* ------------------------------------------------------------------------
-         2. THEME ACCENT SWITCHER
+         2. THEME TEMPERATURE & ACCENT SWITCHER
          ------------------------------------------------------------------------ */
       const themeDots = document.querySelectorAll('.theme-dot');
+      const themeColors = {
+        sunset:  { p1: 'rgba(249, 115, 22, 0.58)',  p2: 'rgba(251, 113, 133, 0.48)', line: '249, 115, 22',  spot: 'rgba(249, 115, 22, 0.085)' },
+        purple:  { p1: 'rgba(168, 85, 247, 0.55)',  p2: 'rgba(6, 182, 212, 0.45)',   line: '168, 85, 247',  spot: 'rgba(168, 85, 247, 0.075)' },
+        cyan:    { p1: 'rgba(0, 242, 254, 0.52)',   p2: 'rgba(79, 172, 254, 0.45)',  line: '0, 242, 254',   spot: 'rgba(0, 242, 254, 0.075)' },
+        emerald: { p1: 'rgba(16, 185, 129, 0.52)',  p2: 'rgba(6, 182, 212, 0.45)',   line: '16, 185, 129',  spot: 'rgba(16, 185, 129, 0.075)' },
+        rose:    { p1: 'rgba(244, 63, 94, 0.55)',   p2: 'rgba(251, 146, 60, 0.45)',  line: '244, 63, 94',   spot: 'rgba(244, 63, 94, 0.08)' }
+      };
+      let activeThemeKey = 'sunset';
+
       themeDots.forEach(dot => {
         dot.addEventListener('click', () => {
           themeDots.forEach(d => d.classList.remove('active'));
           dot.classList.add('active');
           const color = dot.getAttribute('data-color');
-          if (color === 'purple') {
+          activeThemeKey = color;
+
+          if (color === 'sunset') {
             document.documentElement.removeAttribute('data-theme');
           } else {
             document.documentElement.setAttribute('data-theme', color);
           }
-          showToast(`Switched accent theme to ${color.toUpperCase()}! ✨`);
+
+          if (spotlight && themeColors[color]) {
+            spotlight.style.background = `radial-gradient(640px circle at var(--mouse-x, 50vw) var(--mouse-y, 50vh), ${themeColors[color].spot}, transparent 80%)`;
+          }
+
+          if (typeof particles !== 'undefined' && themeColors[color]) {
+            particles.forEach((p, idx) => {
+              p.color = idx % 2 === 0 ? themeColors[color].p1 : themeColors[color].p2;
+            });
+          }
+
+          showToast(`Switched theme temperature to ${color.toUpperCase()}! ✨`);
         });
       });
 
@@ -2937,7 +3179,8 @@
           this.baseY = this.y;
           this.speedX = (Math.random() - 0.5) * 0.8;
           this.speedY = (Math.random() - 0.5) * 0.8;
-          this.color = Math.random() > 0.5 ? 'rgba(168, 85, 247, 0.55)' : 'rgba(6, 182, 212, 0.45)';
+          const palette = themeColors[activeThemeKey] || themeColors.sunset;
+          this.color = Math.random() > 0.5 ? palette.p1 : palette.p2;
         }
 
         update() {
@@ -2993,7 +3236,8 @@
 
             if (distance < maxDist) {
               let opacity = 1 - (distance / maxDist);
-              ctx.strokeStyle = `rgba(168, 85, 247, ${opacity * 0.18})`;
+              const lineRgb = (themeColors[activeThemeKey] || themeColors.sunset).line;
+              ctx.strokeStyle = `rgba(${lineRgb}, ${opacity * 0.2})`;
               ctx.lineWidth = 0.8;
               ctx.beginPath();
               ctx.moveTo(particles[a].x, particles[a].y);
@@ -3040,13 +3284,20 @@
       }
 
       /* ------------------------------------------------------------------------
-         6. NAVBAR SCROLL EFFECT & ACTIVE LINK SCROLLSPY
+         6. NAVBAR SCROLL EFFECT, PROGRESS BAR & ACTIVE LINK SCROLLSPY
          ------------------------------------------------------------------------ */
       const navbar = document.getElementById('navbar');
       const navLinks = document.querySelectorAll('.nav-link');
       const sections = document.querySelectorAll('section');
+      const scrollProgress = document.getElementById('scroll-progress');
 
       window.addEventListener('scroll', () => {
+        if (scrollProgress) {
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const progress = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+          scrollProgress.style.width = `${progress}%`;
+        }
+
         if (window.scrollY > 50) {
           navbar.classList.add('scrolled');
         } else {
@@ -3069,6 +3320,35 @@
             link.classList.add('active');
           }
         });
+      });
+
+      /* ------------------------------------------------------------------------
+         6B. INTERACTIVE CARD INNER GLOW & STAT COUNT-UP
+         ------------------------------------------------------------------------ */
+      document.querySelectorAll('.glass-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--card-x', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--card-y', `${e.clientY - rect.top}px`);
+        });
+      });
+
+      document.querySelectorAll('.count-up').forEach(el => {
+        const target = parseInt(el.getAttribute('data-target'), 10);
+        if (isNaN(target)) return;
+        let current = 0;
+        const duration = 1100;
+        const stepTime = 20;
+        const increment = Math.max(1, Math.ceil(target / (duration / stepTime)));
+        const timer = setInterval(() => {
+          current += increment;
+          if (current >= target) {
+            el.textContent = target;
+            clearInterval(timer);
+          } else {
+            el.textContent = current;
+          }
+        }, stepTime);
       });
 
       /* ------------------------------------------------------------------------
